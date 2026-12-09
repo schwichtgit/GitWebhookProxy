@@ -4,7 +4,9 @@ All notable changes to this fork are documented here. The format follows
 [Keep a Changelog](https://keepachangelog.com/en/1.1.0/) and versions follow
 [Semantic Versioning](https://semver.org/).
 
-## [Unreleased]
+## [0.3.3] - 2026-12-08
+
+Maintenance release. No changes to behavior, flags or chart values.
 
 ### Changed
 
@@ -165,6 +167,7 @@ Read these before upgrading from upstream 0.2.x:
 Releases up to v0.2.79 were published by
 [stakater/GitWebhookProxy](https://github.com/stakater/GitWebhookProxy/releases).
 
+[0.3.3]: https://github.com/schwichtgit/GitWebhookProxy/releases/tag/v0.3.3
 [0.3.2]: https://github.com/schwichtgit/GitWebhookProxy/releases/tag/v0.3.2
 [0.3.1]: https://github.com/schwichtgit/GitWebhookProxy/releases/tag/v0.3.1
 [0.3.0]: https://github.com/schwichtgit/GitWebhookProxy/releases/tag/v0.3.0
