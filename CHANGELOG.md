@@ -4,6 +4,16 @@ All notable changes to this fork are documented here. The format follows
 [Keep a Changelog](https://keepachangelog.com/en/1.1.0/) and versions follow
 [Semantic Versioning](https://semver.org/).
 
+## [Unreleased]
+
+### Changed
+
+- Go 1.27.5 (go.mod, mise toolchain and the `golang:1.27.5-alpine3.24`
+  builder image, pinned by digest). govulncheck reports no known
+  vulnerabilities.
+- Dependency updates from Dependabot: distroless `static-debian13:nonroot`
+  base image digest (#11) and GitHub Actions minor/patch updates (#14).
+
 ## [0.3.2] - 2026-11-10
 
 Maintenance release. No changes to flags or chart values.
